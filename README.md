@@ -2,16 +2,12 @@
 
 Pure Vanilla HTML / CSS / JS. No libraries, no physics engines.
 
-## Run / Setup
-1. Open `index.html` (or the deployed link) in a browser window — the ball spawns automatically.
-2. Open the **same URL** in a second window (same browser & origin; BroadcastChannel is same-origin).
-3. Place the windows **side-by-side** (left/right). The facing edges glow when linked.
-4. Flick the ball, or drag in empty space to launch it (the dashed line shows direction/speed). `R` or the button respawns the ball.
-5. Close one window: its edge turns into a solid wall within ~1.5 s.
 
-Deploy: push the folder to GitHub and import it on Vercel (static site, no build step).
+## Screenshots / Recording:
 
-> Screenshots / screen recording: _add here_
+https://github.com/user-attachments/assets/2a949779-d65a-4ee6-9e68-15b77d32a254
+
+
 
 ## Features
 - BroadcastChannel peer discovery + HUD (window ID, link status, peers, portals, ball location)
